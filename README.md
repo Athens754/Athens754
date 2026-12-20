@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I'm Athens754
 
-<!--
-**Athens754/Athens754** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Cloud engineer.
 
-Here are some ideas to get you started:
+Hi everyone, I'm a security engineer. Building with OCaml. Loves running and rock climbing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Cloud engineer · SQL.
+
+**Random fact:** I own more keyboards than desks.
+
+**Languages:** Speaks Catalan, Norwegian & a bit of Serbian
+
+**Currently:** Learning Go and Julia; Exploring automation.
